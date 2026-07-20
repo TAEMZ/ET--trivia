@@ -1,0 +1,469 @@
+{
+  "category": "language_script",
+  "category_am": "ቋንቋና ፊደል",
+  "version": "0.1",
+  "batch": 1,
+  "notes": "AM draft for native review. Emphasis on Ethiopian novelists per user request.",
+  "questions": [
+    {
+      "id": "language_script_001",
+      "level": 2,
+      "question_en": "Hadis Alemayehu's landmark 1968 Amharic novel 'Fikir Eske Mekabir' is usually translated into English as what?",
+      "question_am": "የሐዲስ ዓለማየሁ 'ፍቅር እስከ መቃብር' ወደ እንግሊዝኛ እንዴት ይተረጎማል?",
+      "options_en": [
+        "Love Unto the Grave",
+        "The Thirteenth Sun",
+        "Shinega's Village",
+        "The Conscript"
+      ],
+      "options_am": [
+        "ፍቅር እስከ መቃብር",
+        "አሥራ ሦስተኛው ፀሐይ",
+        "የሺነጋ መንደር",
+        "የጦር ምልምል"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Hadis Alemayehu's 'Fikir Eske Mekabir' is a foundational work of modern Amharic prose.",
+      "explanation_am": "'ፍቅር እስከ መቃብር' መሰረታዊ የአማርኛ ልብወለድ ነው።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/art/Ethiopian-literature"
+    },
+    {
+      "id": "language_script_002",
+      "level": 4,
+      "question_en": "Which Ethiopian novelist authored 'Oromay' (1983) and disappeared in 1984 under the Derg?",
+      "question_am": "በ1983 'ኦሮማይ'ን ጽፎ በ1984 በደርግ ዘመን የጠፋው ደራሲ ማን ነው?",
+      "options_en": [
+        "Bealu Girma",
+        "Hadis Alemayehu",
+        "Berhanu Zerihun",
+        "Daniachew Worku"
+      ],
+      "options_am": [
+        "በዓሉ ግርማ",
+        "ሐዲስ ዓለማየሁ",
+        "ብርሃኑ ዘሪሁን",
+        "ዳኛቸው ወርቁ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Bealu Girma's 'Oromay' criticized the Derg's Red Star campaign.",
+      "explanation_am": "በዓሉ ግርማ 'ኦሮማይ'ን በመጻፉ የደርግን ቀይ ኮከብ ዘመቻ አጥቅቷል።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/art/Ethiopian-literature"
+    },
+    {
+      "id": "language_script_003",
+      "level": 6,
+      "question_en": "Afewerk Gebre Iyesus's 'Ləbb Wäläd Tarik' (1908) is most often cited as what milestone?",
+      "question_am": "የአፈወርቅ ገብረ እየሱስ 'ልብ ወለድ ታሪክ' (1908) እንደ ምን ይታወቃል?",
+      "options_en": [
+        "The earliest Amharic novel",
+        "The first Amharic dictionary",
+        "The first Amharic newspaper",
+        "The first Amharic Bible translation"
+      ],
+      "options_am": [
+        "የመጀመሪያው የአማርኛ ልብወለድ",
+        "የመጀመሪያው የአማርኛ መዝገበ-ቃላት",
+        "የመጀመሪያው የአማርኛ ጋዜጣ",
+        "የመጀመሪያው የአማርኛ መጽሐፍ ቅዱስ ትርጉም"
+      ],
+      "correct_index": 0,
+      "explanation_en": "'Ləbb Wäläd Tarik' printed in Rome in 1908 is generally identified as the earliest Amharic novel.",
+      "explanation_am": "'ልብ ወለድ ታሪክ' (1908) እንደ የመጀመሪያው የአማርኛ ልብወለድ ይታወቃል።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/art/Ethiopian-literature"
+    },
+    {
+      "id": "language_script_004",
+      "level": 5,
+      "question_en": "Which Ethiopian poet-playwright wrote 'Oda Oak Oracle' (1965) and translated Shakespeare into Amharic?",
+      "question_am": "'ኦዳ ኦክ ኦራክል'ን የጻፈው የሼክስፒርን ወደ አማርኛ የተረጎመው ማን ነው?",
+      "options_en": [
+        "Tsegaye Gabre-Medhin",
+        "Mengistu Lemma",
+        "Kebede Mikael",
+        "Sahle Selassie Berhane Mariam"
+      ],
+      "options_am": [
+        "ጸጋዬ ገብረመድህን",
+        "መንግስቱ ለማ",
+        "ከበደ ሚካኤል",
+        "ሣህለ ሥላሴ ብርሃነ ማርያም"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Tsegaye Gabre-Medhin (1936-2006) was Ethiopia's poet laureate.",
+      "explanation_am": "ጸጋዬ ገብረመድህን (1936-2006) የኢትዮጵያ የግጥም ሎሬት ነበር።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/biography/Tsegaye-Gabre-Medhin"
+    },
+    {
+      "id": "language_script_005",
+      "level": 5,
+      "question_en": "Sahle Selassie Berhane Mariam's 1964 novel 'Shinega's Village' was written in which language?",
+      "question_am": "የሣህለ ሥላሴ 'Shinega's Village' (1964) በየትኛው ቋንቋ ተጽፏል?",
+      "options_en": [
+        "English",
+        "Amharic",
+        "Ge'ez",
+        "Tigrinya"
+      ],
+      "options_am": [
+        "እንግሊዝኛ",
+        "አማርኛ",
+        "ግዕዝ",
+        "ትግርኛ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "'Shinega's Village' (UC Press, 1964) was written in English depicting Gurage rural life.",
+      "explanation_am": "'Shinega's Village' (1964) በእንግሊዝኛ ተጽፏል።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/art/Ethiopian-literature"
+    },
+    {
+      "id": "language_script_006",
+      "level": 6,
+      "question_en": "Daniachew Worku's 'The Thirteenth Sun' (1973) takes its title from a feature of which Ethiopian system?",
+      "question_am": "የዳኛቸው ወርቁ 'The Thirteenth Sun' (1973) ርዕሱ ከየትኛው ሥርዓት ነው?",
+      "options_en": [
+        "The 13-month Ethiopian calendar",
+        "The 12 zodiac signs",
+        "The Ge'ez numeral system",
+        "The 7-vowel fidel order"
+      ],
+      "options_am": [
+        "የ13 ወራቱ የኢትዮጵያ የቀን አቆጣጠር",
+        "የ12 የዘራ ምልክቶች",
+        "የግዕዝ ቁጥር አጻጻፍ",
+        "የ7 አናባቢዎች የፊደል ተራ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "The title alludes to the Ethiopian calendar's 13th month, Pagume.",
+      "explanation_am": "ርዕሱ የ13ኛውን ወር ጳጉሜ ያመለክታል።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/art/Ethiopian-literature"
+    },
+    {
+      "id": "language_script_007",
+      "level": 7,
+      "question_en": "Mengistu Lemma (1924-1988) is best remembered in Amharic letters for work in which genre?",
+      "question_am": "መንግስቱ ለማ (1924-1988) በምን የጽሑፍ ዘርፍ ይታወቃል?",
+      "options_en": [
+        "Comic stage drama",
+        "Historical biography",
+        "Children's poetry",
+        "Travel writing"
+      ],
+      "options_am": [
+        "የመድረክ አስቂኝ ተውኔት",
+        "ታሪካዊ ሕይወት ታሪክ",
+        "የልጆች ግጥም",
+        "የጉዞ ጽሑፍ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Mengistu Lemma is a leading figure in modern Amharic comic theatre.",
+      "explanation_am": "መንግስቱ ለማ በዘመናዊ የአማርኛ አስቂኝ ቴአትር ግንባር ቀደም ነው።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/art/Ethiopian-literature"
+    },
+    {
+      "id": "language_script_008",
+      "level": 6,
+      "question_en": "Heruy Wolde Selassie is associated with the development of which literary form in Amharic?",
+      "question_am": "ኅሩይ ወልደ ሥላሴ በአማርኛ የየትኛውን ጽሑፍ ዘርፍ ጋር ይያያዛል?",
+      "options_en": [
+        "Modern Amharic prose",
+        "Ge'ez liturgical hymnody",
+        "Oral Oromo epic",
+        "Tigrinya newspaper journalism"
+      ],
+      "options_am": [
+        "ዘመናዊ የአማርኛ ስነ-ጽሑፍ",
+        "የግዕዝ የቤተ ክርስቲያን ዝማሬ",
+        "የኦሮምኛ የቃል ግጥም",
+        "የትግርኛ ጋዜጣ ጋዜጠኝነት"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Heruy Wolde Selassie (1878-1938) helped shape modern written Amharic.",
+      "explanation_am": "ኅሩይ ወልደ ሥላሴ (1878-1938) ዘመናዊውን አማርኛ ጽሑፍ በመቅረጽ ይታወቃል።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/art/Ethiopian-literature"
+    },
+    {
+      "id": "language_script_009",
+      "level": 3,
+      "question_en": "The Ge'ez script ('fidel') has how many vowel orders per consonant?",
+      "question_am": "የግዕዝ ፊደል በአንድ ተናባቢ ስንት ድምፅ ዓይነቶች አሉት?",
+      "options_en": [
+        "7",
+        "5",
+        "10",
+        "33"
+      ],
+      "options_am": [
+        "7",
+        "5",
+        "10",
+        "33"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Each base consonant has seven 'orders' marking different vowels: 33 × 7 = 231 core characters.",
+      "explanation_am": "እያንዳንዱ ተናባቢ ሰባት ድምፅ ዓይነቶች አሉት፣ 33×7=231።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/topic/Ethiopic-alphabet"
+    },
+    {
+      "id": "language_script_010",
+      "level": 2,
+      "question_en": "Amharic belongs to which language family?",
+      "question_am": "አማርኛ የየትኛው የቋንቋ ቤተሰብ አባል ነው?",
+      "options_en": [
+        "Semitic (Afro-Asiatic)",
+        "Cushitic (Afro-Asiatic)",
+        "Nilo-Saharan",
+        "Niger-Congo"
+      ],
+      "options_am": [
+        "ሴማዊ (አፍሮ-እስያዊ)",
+        "ኩሻዊ (አፍሮ-እስያዊ)",
+        "ናይሎ-ሰሐራዊ",
+        "ናይጀር-ኮንጎ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Amharic is a South Semitic language within Afro-Asiatic.",
+      "explanation_am": "አማርኛ በአፍሮ-እስያዊ ደቡብ ሴማዊ ቅርንጫፍ ነው።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/topic/Amharic-language"
+    },
+    {
+      "id": "language_script_011",
+      "level": 4,
+      "question_en": "According to Ethnologue, roughly how many living languages are spoken in Ethiopia?",
+      "question_am": "በኤትኖሎግ መሰረት በኢትዮጵያ ስንት ሕያው ቋንቋዎች ይነገራሉ?",
+      "options_en": [
+        "About 85",
+        "About 12",
+        "About 30",
+        "About 200"
+      ],
+      "options_am": [
+        "በግምት 85",
+        "በግምት 12",
+        "በግምት 30",
+        "በግምት 200"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Ethnologue lists around 85 living languages.",
+      "explanation_am": "ኤትኖሎግ 85 ገደማ ቋንቋዎች ይዘረዝራል።",
+      "source_citation": "Ethnologue",
+      "source_url": "https://www.ethnologue.com/country/ET/"
+    },
+    {
+      "id": "language_script_012",
+      "level": 3,
+      "question_en": "Ge'ez today functions chiefly in what role?",
+      "question_am": "ግዕዝ ዛሬ በምን አይነት ሚና ያገለግላል?",
+      "options_en": [
+        "Liturgical and classical literary language",
+        "Trade language of the Horn",
+        "Government working language",
+        "Inter-ethnic lingua franca"
+      ],
+      "options_am": [
+        "የቤተ ክርስቲያንና ጥንታዊ ስነ-ጽሑፍ ቋንቋ",
+        "የቀጠናው የንግድ ቋንቋ",
+        "የመንግስት የስራ ቋንቋ",
+        "የብሔር ብሔረሰብ ማገናኛ ቋንቋ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Ge'ez survives chiefly as a liturgical and classical literary language.",
+      "explanation_am": "ግዕዝ በዋናነት የቤተ ክርስቲያንና ጥንታዊ ጽሑፍ ቋንቋ ሆኖ ይቀጥላል።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/topic/Geez-language"
+    },
+    {
+      "id": "language_script_013",
+      "level": 5,
+      "question_en": "Saint Yared is traditionally credited with developing what?",
+      "question_am": "ቅዱስ ያሬድ ምን እንደፈጠረ ይታመናል?",
+      "options_en": [
+        "A system of Ethiopian musical notation",
+        "The Ge'ez alphabet itself",
+        "The Ethiopian 13-month calendar",
+        "The first Amharic dictionary"
+      ],
+      "options_am": [
+        "የኢትዮጵያ የዜማ አጻጻፍ ስርዓት",
+        "የግዕዝ ፊደል",
+        "የኢትዮጵያ የ13 ወራት ቀን አቆጣጠር",
+        "የመጀመሪያው የአማርኛ መዝገበ-ቃላት"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Saint Yared (c. 505-571) is credited with composing Ethiopia's chant modes and notation.",
+      "explanation_am": "ቅዱስ ያሬድ (505-571) የዜማ አጻጻፍ ስርዓት እንደፈጠረ ይታመናል።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/art/Ethiopian-literature"
+    },
+    {
+      "id": "language_script_014",
+      "level": 4,
+      "question_en": "Tigrinya is most closely related to which other Ethiopian language?",
+      "question_am": "ትግርኛ ከየትኛው የኢትዮጵያ ቋንቋ ጋር በጣም ይቀራረባል?",
+      "options_en": [
+        "Ge'ez (and Amharic, North Ethiopian Semitic)",
+        "Oromo",
+        "Somali",
+        "Sidamo"
+      ],
+      "options_am": [
+        "ግዕዝና አማርኛ",
+        "ኦሮምኛ",
+        "ሶማልኛ",
+        "ሲዳምኛ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Tigrinya, like Tigre and Ge'ez, is North Ethio-Semitic.",
+      "explanation_am": "ትግርኛ ሰሜን ኢትዮጵያዊ ሴማዊ ቋንቋ ነው።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/topic/Tigrinya-language"
+    },
+    {
+      "id": "language_script_015",
+      "level": 3,
+      "question_en": "Oromo belongs to which branch of Afro-Asiatic?",
+      "question_am": "ኦሮምኛ የአፍሮ-እስያዊ የቱ ቅርንጫፍ ነው?",
+      "options_en": [
+        "Cushitic",
+        "Semitic",
+        "Omotic",
+        "Berber"
+      ],
+      "options_am": [
+        "ኩሻዊ",
+        "ሴማዊ",
+        "ኦሞቲክ",
+        "በርበር"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Oromo (Afaan Oromoo) is a Cushitic language.",
+      "explanation_am": "ኦሮምኛ ኩሻዊ ቋንቋ ነው።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/topic/Oromo-language"
+    },
+    {
+      "id": "language_script_016",
+      "level": 7,
+      "question_en": "Donald Levine's 1965 study of Amhara culture is known by what title?",
+      "question_am": "የዶናልድ ሌቪን የ1965 ጥናት ስም ምንድን ነው?",
+      "options_en": [
+        "Wax and Gold",
+        "Greater Ethiopia",
+        "The Afersata",
+        "The Conscript"
+      ],
+      "options_am": [
+        "ሰምና ወርቅ",
+        "ታላቋ ኢትዮጵያ",
+        "አፈርሳታ",
+        "የጦር ምልምል"
+      ],
+      "correct_index": 0,
+      "explanation_en": "'Wax and Gold' (1965) by Donald N. Levine takes its title from the Amharic poetic device.",
+      "explanation_am": "'Wax and Gold' (1965) ርዕሱን ከ'ሰምና ወርቅ' አግኝቷል።",
+      "source_citation": "Internet Archive",
+      "source_url": "https://archive.org/details/waxgoldtraditio00levi"
+    },
+    {
+      "id": "language_script_017",
+      "level": 8,
+      "question_en": "The Amharic poetic technique 'sämmənna wärq' is best described as what?",
+      "question_am": "'ሰምና ወርቅ' እንዴት ይገለጻል?",
+      "options_en": [
+        "A double-meaning verse",
+        "A two-line praise song",
+        "An acrostic naming the poet",
+        "A counted-syllable form"
+      ],
+      "options_am": [
+        "ሁለት ትርጉም ያለው ግጥም",
+        "የሁለት መስመር ምስጋና",
+        "የገጣሚ ስም የሚገልጥ አክሮስቲክ",
+        "የቆጠራ ቅርጽ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Sämmənna wärq is a verse with surface ('wax') and hidden ('gold') meanings.",
+      "explanation_am": "ሰምና ወርቅ ግልጽና ስውር ሁለት ትርጉም ያለው ግጥም ነው።",
+      "source_citation": "Internet Archive",
+      "source_url": "https://archive.org/details/waxgoldtraditio00levi"
+    },
+    {
+      "id": "language_script_018",
+      "level": 6,
+      "question_en": "Bahru Zewde's standard work on modern Ethiopian history covers which period?",
+      "question_am": "የባህሩ ዘውዴ መጽሐፍ የትኛውን ዘመን ይሸፍናል?",
+      "options_en": [
+        "1855-1991",
+        "1270-1632",
+        "1500-1855",
+        "1941-2000"
+      ],
+      "options_am": [
+        "1855-1991",
+        "1270-1632",
+        "1500-1855",
+        "1941-2000"
+      ],
+      "correct_index": 0,
+      "explanation_en": "'A History of Modern Ethiopia, 1855-1991' covers from Tewodros II to the fall of the Derg.",
+      "explanation_am": "'A History of Modern Ethiopia, 1855-1991' ከቴዎድሮስ እስከ ደርግ ውድቀት ይሸፍናል።",
+      "source_citation": "Internet Archive",
+      "source_url": "https://archive.org/details/historyofmoderne0000bahr"
+    },
+    {
+      "id": "language_script_019",
+      "level": 5,
+      "question_en": "Ethiopian numerals are historically derived from which writing tradition?",
+      "question_am": "የኢትዮጵያ ቁጥሮች ከየትኛው ጽሑፍ ትውፊት የተወሰዱ ናቸው?",
+      "options_en": [
+        "Greek numerals",
+        "Roman numerals",
+        "Arabic numerals",
+        "Hebrew numerals"
+      ],
+      "options_am": [
+        "የግሪክ ቁጥሮች",
+        "የሮማ ቁጥሮች",
+        "የዓረብ ቁጥሮች",
+        "የዕብራይስጥ ቁጥሮች"
+      ],
+      "correct_index": 0,
+      "explanation_en": "The 20 Ethiopic numerals are adapted from Greek numerals.",
+      "explanation_am": "20 የኢትዮጵያ ቁጥሮች ከግሪክ ቁጥሮች የተወሰዱ ናቸው።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/topic/Ethiopic-alphabet"
+    },
+    {
+      "id": "language_script_020",
+      "level": 7,
+      "question_en": "Berhanu Zerihun's novels primarily treated which broad theme?",
+      "question_am": "የብርሃኑ ዘሪሁን ልብወለዶች የትኛውን ጭብጥ ይዳስሳሉ?",
+      "options_en": [
+        "Social and political change in 20th-century Ethiopia",
+        "Pre-Aksumite mythology",
+        "Maritime adventure",
+        "Children's animal fables"
+      ],
+      "options_am": [
+        "በ20ኛው ክፍለ ዘመን የኢትዮጵያ ማህበራዊ ለውጥ",
+        "ቅድመ-አክሱም አፈ ታሪክ",
+        "የባሕር ጉዞ",
+        "የልጆች የእንስሳት ተረት"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Berhanu Zerihun (1933/34-1987) wrote about Ethiopian social and political life.",
+      "explanation_am": "ብርሃኑ ዘሪሁን (1933/34-1987) ስለ ማህበራዊና ፖለቲካ ሕይወት ጽፏል።",
+      "source_citation": "Britannica",
+      "source_url": "https://www.britannica.com/art/Ethiopian-literature"
+    }
+  ]
+}

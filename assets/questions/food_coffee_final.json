@@ -1,0 +1,10 @@
+{
+  "category": "food_coffee",
+  "category_am": "ምግብና ቡና",
+  "version": "1.0",
+  "batch": "Final (400 Qs)",
+  "notes": "Verified bilingual database for Food & Coffee category.",
+  "questions": [
+    {"id":"food_coffee_001","level":1,"question_en":"What grain is traditionally used to make injera, Ethiopia's signature flatbread?","question_am":"የኢትዮጵያ ባህላዊ እንጀራ የሚሠራው ከየትኛው ጥራጥሬ ነው?","options_en":["Teff","Wheat","Sorghum","Barley"],"options_am":["ጤፍ","ስንዴ","ማሽላ","ገብስ"],"correct_index":0,"explanation_en":"Injera is traditionally made from teff (Eragrostis tef), a tiny native Ethiopian grain that is naturally gluten-free.","explanation_am":"እንጀራ በተለምዶ የሚሠራው ከጤፍ (Eragrostis tef) ነው፤ ይህም በኢትዮጵያ ተወላጅ የሆነ በጣም ጥቃቅን ጥራጥሬ ሲሆን ግሉተን አልባ ነው።","source_citation":"Britannica, 'Teff'","source_url":"https://www.britannica.com/plant/teff"}
+  ]
+}

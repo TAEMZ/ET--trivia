@@ -1,0 +1,423 @@
+{
+  "category": "traditions_customs",
+  "category_am": "ባህልና ሥርዓት",
+  "version": "0.1",
+  "batch": 1,
+  "notes": "AM draft for native review.",
+  "questions": [
+    {
+      "id": "traditions_customs_001",
+      "level": 1,
+      "question_en": "On what Gregorian date is Enkutatash, the Ethiopian New Year, most commonly celebrated?",
+      "question_am": "እንቁጣጣሽ በብዛት የሚከበረው በየትኛው የግሪጎሪያን ቀን ነው?",
+      "options_en": [
+        "September 1",
+        "September 11",
+        "October 1",
+        "August 22"
+      ],
+      "options_am": [
+        "መስከረም 1",
+        "መስከረም 11",
+        "ጥቅምት 1",
+        "ነሐሴ 22"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Enkutatash falls on Meskerem 1, corresponding to September 11 (Gregorian).",
+      "explanation_am": "እንቁጣጣሽ በመስከረም 1 (በግሪጎሪያን መስከረም 11) ነው።",
+      "source_citation": "EBSCO",
+      "source_url": "https://www.ebsco.com/research-starters/history/ethiopian-new-year"
+    },
+    {
+      "id": "traditions_customs_002",
+      "level": 1,
+      "question_en": "How many months are in the Ethiopian calendar?",
+      "question_am": "የኢትዮጵያ የዘመን አቆጣጠር ስንት ወራት አሉት?",
+      "options_en": [
+        "12",
+        "13",
+        "10",
+        "14"
+      ],
+      "options_am": [
+        "12",
+        "13",
+        "10",
+        "14"
+      ],
+      "correct_index": 1,
+      "explanation_en": "13 months: 12 of 30 days plus Pagume (5 or 6 days).",
+      "explanation_am": "13 ወራት፦ 12 በ30 ቀን ሲሆን ጳጉሜ 5 ወይም 6 ቀን አለው።",
+      "source_citation": "Embassy of Ethiopia",
+      "source_url": "https://ethiopianembassy.org/ethiopian-time/"
+    },
+    {
+      "id": "traditions_customs_003",
+      "level": 2,
+      "question_en": "What is the name of the 13th month?",
+      "question_am": "13ኛው ወር ምን ይባላል?",
+      "options_en": [
+        "Meskerem",
+        "Pagume",
+        "Tahsas",
+        "Nehase"
+      ],
+      "options_am": [
+        "መስከረም",
+        "ጳጉሜ",
+        "ታኅሣሥ",
+        "ነሐሴ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Pagume is the short 13th month.",
+      "explanation_am": "ጳጉሜ 13ኛው አጭር ወር ነው።",
+      "source_citation": "Embassy of Ethiopia",
+      "source_url": "https://ethiopianembassy.org/ethiopian-time/"
+    },
+    {
+      "id": "traditions_customs_004",
+      "level": 2,
+      "question_en": "In Ethiopian time, what corresponds to 6:00 AM Western time?",
+      "question_am": "6 ጥዋት (ፈረንጅ) በኢትዮጵያ ምን ይባላል?",
+      "options_en": [
+        "1 o'clock",
+        "6 o'clock",
+        "12 o'clock",
+        "9 o'clock"
+      ],
+      "options_am": [
+        "1 ሰዓት",
+        "6 ሰዓት",
+        "12 ሰዓት",
+        "9 ሰዓት"
+      ],
+      "correct_index": 2,
+      "explanation_en": "Ethiopian time starts at sunrise; Western 6 AM = 12 in Ethiopian time.",
+      "explanation_am": "የኢትዮጵያ ሰዓት ከፀሐይ መውጣት ይጀምራል።",
+      "source_citation": "Addis Today",
+      "source_url": "https://addistoday.com/tools/ethiopian-time/"
+    },
+    {
+      "id": "traditions_customs_007",
+      "level": 1,
+      "question_en": "What are the names of the three rounds of coffee in the Ethiopian coffee ceremony, in order?",
+      "question_am": "የቡና ሥነ-ሥርዓት ሦስቱ ዙሮች በቅደም ተከተል ምን ይባላሉ?",
+      "options_en": [
+        "Abol, Tona, Baraka",
+        "Bunna, Buna, Berekt",
+        "Tej, Tella, Talla",
+        "Selam, Selama, Selamta"
+      ],
+      "options_am": [
+        "አቦል፣ ቶና፣ በረካ",
+        "ቡና፣ ቡና፣ በረከት",
+        "ጠጅ፣ ጠላ፣ ጣላ",
+        "ሰላም፣ ሰላማ፣ ሰላምታ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Three rounds: Abol, Tona, Baraka (the 'blessing' round).",
+      "explanation_am": "ሦስቱ ዙሮች አቦል፣ ቶና፣ በረካ ናቸው።",
+      "source_citation": "Coffee Behind The Scenes",
+      "source_url": "http://www.coffeebehindthescenes.com/en/2019/01/08/abol-tona-baraka-behind-the-coffee-ceremony/"
+    },
+    {
+      "id": "traditions_customs_008",
+      "level": 2,
+      "question_en": "What is the traditional Ethiopian clay coffee pot called?",
+      "question_am": "የቡና ሥነ-ሥርዓት ባህላዊ ሸክላ ድስት ምን ይባላል?",
+      "options_en": [
+        "Mokebe",
+        "Jebena",
+        "Sini",
+        "Mortar"
+      ],
+      "options_am": [
+        "ሞቀቤ",
+        "ጀበና",
+        "ሲኒ",
+        "ሙቀጫ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "The jebena is a handmade clay pot with round base, slender neck, and pouring spout.",
+      "explanation_am": "ጀበና በእጅ የተሠራ ሸክላ ድስት ነው።",
+      "source_citation": "Ancient Cookware",
+      "source_url": "https://ancientcookware.com/ethiopian-collection/ethiopian-clay-jebena-coffee-pot-detail"
+    },
+    {
+      "id": "traditions_customs_009",
+      "level": 3,
+      "question_en": "In the Ethiopian coffee ceremony, what is burned during the ritual called?",
+      "question_am": "በቡና ሥነ-ሥርዓት የሚታጠነው ምን ይባላል?",
+      "options_en": [
+        "Berbere",
+        "Etan",
+        "Mitmita",
+        "Tej"
+      ],
+      "options_am": [
+        "በርበሬ",
+        "ዕጣን",
+        "ሚጥሚጣ",
+        "ጠጅ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Etan is frankincense burned during the ceremony.",
+      "explanation_am": "ዕጣን በቡና ሥነ-ሥርዓት ይታጠናል።",
+      "source_citation": "Lavazza",
+      "source_url": "https://www.lavazzausa.com/en/other-than-coffee/coffee-ceremony-eritrea-ethiopia-rituals-tradition"
+    },
+    {
+      "id": "traditions_customs_010",
+      "level": 2,
+      "question_en": "What is the traditional Ethiopian shoulder dance called?",
+      "question_am": "ባህላዊ ኢትዮጵያዊ የትከሻ ጭፈራ ምን ይባላል?",
+      "options_en": [
+        "Eskista",
+        "Gurage",
+        "Iskinder",
+        "Azmari"
+      ],
+      "options_am": [
+        "እስክስታ",
+        "ጉራጌ",
+        "እስክንድር",
+        "አዝማሪ"
+      ],
+      "correct_index": 0,
+      "explanation_en": "Eskista means 'dancing shoulders' in Amharic.",
+      "explanation_am": "እስክስታ 'ትከሻ ማድነቅ' ማለት ነው።",
+      "source_citation": "DanceUs",
+      "source_url": "https://www.danceus.org/style/eskista-dance-ethiopia/"
+    },
+    {
+      "id": "traditions_customs_011",
+      "level": 2,
+      "question_en": "What is the traditional white embroidered women's dress called?",
+      "question_am": "ባህላዊ ነጭ ጥልፍ የሴቶች ቀሚስ ምን ይባላል?",
+      "options_en": [
+        "Netela",
+        "Habesha kemis",
+        "Gabi",
+        "Shamma"
+      ],
+      "options_am": [
+        "ነጠላ",
+        "ሐበሻ ቀሚስ",
+        "ጋቢ",
+        "ሻማ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Habesha kemis is a long white cotton dress with tilet/tibeb embroidery.",
+      "explanation_am": "ሐበሻ ቀሚስ ረጅም ነጭ ቀሚስ ነው።",
+      "source_citation": "EthiopianClothing",
+      "source_url": "https://ethiopianclothing.net/blogs/news/fun-facts-about-habesha-kemis-ethiopian-traditional-dress"
+    },
+    {
+      "id": "traditions_customs_012",
+      "level": 3,
+      "question_en": "Which traditional Ethiopian woven shawl is a thin single-layer worn over a Habesha kemis?",
+      "question_am": "ከሐበሻ ቀሚስ በላይ የሚደረግ ቀጭን ሽርጥ ምን ይባላል?",
+      "options_en": [
+        "Gabi",
+        "Netela",
+        "Bernos",
+        "Kuta"
+      ],
+      "options_am": [
+        "ጋቢ",
+        "ነጠላ",
+        "በርኖስ",
+        "ኩታ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Netela is the single-layer shawl; gabi is the heavier four-layer counterpart.",
+      "explanation_am": "ነጠላ ቀጭን ሽርጥ ነው።",
+      "source_citation": "EthiopianClothing",
+      "source_url": "https://ethiopianclothing.net/blogs/news/fun-facts-about-habesha-kemis-ethiopian-traditional-dress"
+    },
+    {
+      "id": "traditions_customs_013",
+      "level": 2,
+      "question_en": "On what Gregorian date is Genna celebrated?",
+      "question_am": "ገና በየትኛው የግሪጎሪያን ቀን ይከበራል?",
+      "options_en": [
+        "December 25",
+        "January 7",
+        "January 19",
+        "December 31"
+      ],
+      "options_am": [
+        "ታኅሣሥ 25",
+        "ጥር 7",
+        "ጥር 19",
+        "ታኅሣሥ 31"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Genna falls on Tahsas 29 (Gregorian January 7).",
+      "explanation_am": "ገና በታኅሣሥ 29 (ጥር 7) ይውላል።",
+      "source_citation": "Traditional Sports",
+      "source_url": "https://www.traditionalsports.org/traditional-sports/africa/genna-ethiopia.html"
+    },
+    {
+      "id": "traditions_customs_014",
+      "level": 4,
+      "question_en": "During Buhe, what is the bundled-stick torch called?",
+      "question_am": "በቡሄ የሚጠመጠም ችቦ ምን ይባላል?",
+      "options_en": [
+        "Demera",
+        "Chibo",
+        "Mulmul",
+        "Hoya"
+      ],
+      "options_am": [
+        "ደመራ",
+        "ችቦ",
+        "ሙልሙል",
+        "ሆያ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Boys make a chibo torch on Buhe (around Nehase 13).",
+      "explanation_am": "በቡሄ ችቦ ይዘጋጃል።",
+      "source_citation": "AllAfrica",
+      "source_url": "https://allafrica.com/stories/202008190969.html"
+    },
+    {
+      "id": "traditions_customs_015",
+      "level": 3,
+      "question_en": "What is the Ethiopian custom of feeding another a bite of food by hand called?",
+      "question_am": "በእጅ ምግብ ማጎረስ ምን ይባላል?",
+      "options_en": [
+        "Telosh",
+        "Gursha",
+        "Mels",
+        "Selamta"
+      ],
+      "options_am": [
+        "ጥሎሽ",
+        "ጉርሻ",
+        "መልስ",
+        "ሰላምታ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Gursha is feeding another by hand as a sign of affection or respect.",
+      "explanation_am": "ጉርሻ የፍቅርና የክብር ምልክት ነው።",
+      "source_citation": "Comboni",
+      "source_url": "https://lmcomboni.org/blog/en/the-ethiopian-gursha/"
+    },
+    {
+      "id": "traditions_customs_016",
+      "level": 4,
+      "question_en": "What is the pre-wedding gift ceremony called?",
+      "question_am": "ከሠርግ በፊት የሚደረግ የስጦታ ሥነ-ሥርዓት ምን ይባላል?",
+      "options_en": [
+        "Mels",
+        "Telosh",
+        "Kaba",
+        "Eder"
+      ],
+      "options_am": [
+        "መልስ",
+        "ጥሎሽ",
+        "ካባ",
+        "እድር"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Telosh is the gift ceremony at the bride's home before the wedding.",
+      "explanation_am": "ጥሎሽ ከሠርግ በፊት የስጦታ ሥነ-ሥርዓት ነው።",
+      "source_citation": "Harusi Hub",
+      "source_url": "https://blog.harusihub.com/post/ethiopian-wedding-traditions/"
+    },
+    {
+      "id": "traditions_customs_017",
+      "level": 4,
+      "question_en": "In Ethiopian naming, what becomes a child's 'last name' in legal documents?",
+      "question_am": "በኢትዮጵያ የስም ልማድ የልጅ 'የአያት ስም' ምን ይሆናል?",
+      "options_en": [
+        "The mother's first name",
+        "The father's first name",
+        "The clan name",
+        "A chosen surname"
+      ],
+      "options_am": [
+        "የእናት ስም",
+        "የአባት ስም",
+        "የጎሣ ስም",
+        "የተመረጠ ስም"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Legal name is given name + father's given name (no inherited surname).",
+      "explanation_am": "ሕጋዊ ስም የራሱ ስም + የአባት ስም ነው።",
+      "source_citation": "FamilySearch",
+      "source_url": "https://www.familysearch.org/en/wiki/Ethiopia_Naming_Customs"
+    },
+    {
+      "id": "traditions_customs_018",
+      "level": 5,
+      "question_en": "What is the traditional community-based mutual aid association for funerals called?",
+      "question_am": "ለቀብር መረዳዳት የተቋቋመ ባህላዊ ማህበር ምን ይባላል?",
+      "options_en": [
+        "Equb",
+        "Idir",
+        "Mahber",
+        "Senbete"
+      ],
+      "options_am": [
+        "እቁብ",
+        "እድር",
+        "ማኅበር",
+        "ሰንበቴ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Idir is a mutual aid association covering funeral and bereavement costs.",
+      "explanation_am": "እድር ለቀብር መረዳዳት ማህበር ነው።",
+      "source_citation": "Springer",
+      "source_url": "https://link.springer.com/article/10.1007/s43621-025-01506-0"
+    },
+    {
+      "id": "traditions_customs_019",
+      "level": 5,
+      "question_en": "What is the rotating savings and credit association called?",
+      "question_am": "የመከመታ የቁጠባ ማህበር ምን ይባላል?",
+      "options_en": [
+        "Idir",
+        "Equb",
+        "Senbete",
+        "Debo"
+      ],
+      "options_am": [
+        "እድር",
+        "እቁብ",
+        "ሰንበቴ",
+        "ደቦ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Equb is a rotating savings and credit association.",
+      "explanation_am": "እቁብ የመከመታ የቁጠባ ማህበር ነው።",
+      "source_citation": "AllAfrica",
+      "source_url": "https://allafrica.com/stories/202105200495.html"
+    },
+    {
+      "id": "traditions_customs_020",
+      "level": 5,
+      "question_en": "What is the traditional Ethiopian women's braided hairstyle called?",
+      "question_am": "ባህላዊ የኢትዮጵያ የሴቶች ሽሩባ ምን ይባላል?",
+      "options_en": [
+        "Tilet",
+        "Shuruba",
+        "Albaso netela",
+        "Kemis"
+      ],
+      "options_am": [
+        "ጥለት",
+        "ሽሩባ",
+        "አልባሶ ነጠላ",
+        "ቀሚስ"
+      ],
+      "correct_index": 1,
+      "explanation_en": "Shuruba (Albaso braids) is the traditional braided hairstyle.",
+      "explanation_am": "ሽሩባ ባህላዊ የጸጉር አሠራር ነው።",
+      "source_citation": "UNDP Ethiopia",
+      "source_url": "https://www.undp.org/ethiopia/stories/shuruba-providing-healing-and-sanctuary-women-through-beauty-braids-and-cornrows"
+    }
+  ]
+}

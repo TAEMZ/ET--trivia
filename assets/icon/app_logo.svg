@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="#0F172A" />
+  
+  <!-- Outer Tilet Pattern Ring -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="0.1" />
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#EAB308" stroke-width="4" stroke-opacity="0.3" stroke-dasharray="16, 12" />
+  
+  <!-- Crossed Spears (Tor) -->
+  <!-- Left to Right Spear -->
+  <line x1="100" y1="412" x2="412" y2="100" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round" />
+  <polygon points="412,100 395,120 405,130 422,110" fill="#EAB308" />
+  <path d="M 405,107 L 420,92 L 425,102 L 413,115 Z" fill="#EAB308" />
+  <!-- Right to Left Spear -->
+  <line x1="412" y1="412" x2="100" y2="100" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round" />
+  <polygon points="100,100 117,120 107,130 90,110" fill="#EAB308" />
+  <path d="M 107,107 L 92,92 L 87,102 L 99,115 Z" fill="#EAB308" />
+  
+  <!-- Shield Shadow -->
+  <ellipse cx="256" cy="266" rx="110" ry="130" fill="#020617" opacity="0.4" filter="blur(10px)" />
+  
+  <!-- Shield Body (Gaasha) -->
+  <path d="M 256,110 C 370,110 370,390 256,410 C 142,390 142,110 256,110 Z" fill="#1E293B" stroke="#EAB308" stroke-width="8" />
+  
+  <!-- Inner Shield Highlight Ring -->
+  <path d="M 256,130 C 340,130 340,370 256,390 C 172,370 172,130 256,130 Z" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.5" />
+  
+  <!-- Central Emblem / Tilet Star -->
+  <g transform="translate(256, 256)">
+    <!-- Star Points -->
+    <path d="M 0,-50 L 15,-15 L 50,0 L 15,15 L 0,50 L -15,15 L -50,0 L -15,-15 Z" fill="#EAB308" />
+    <path d="M 0,-50 L 10,-10 L 50,0 L 10,10 L 0,50 L -10,10 L -50,0 L -10,-10 Z" fill="#FACC15" />
+    <circle cx="0" cy="0" r="12" fill="#EF4444" />
+    <circle cx="0" cy="0" r="6" fill="#10B981" />
+  </g>
+  
+  <!-- Traditional Accent Lines on Shield -->
+  <path d="M 256,110 L 256,206" stroke="#EAB308" stroke-width="4" stroke-dasharray="8,6" />
+  <path d="M 256,306 L 256,410" stroke="#EAB308" stroke-width="4" stroke-dasharray="8,6" />
+</svg>
