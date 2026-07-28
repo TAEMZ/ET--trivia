@@ -1,4 +1,4 @@
-# know_ethiopia
+# know_ethiopia.
 
 Know Ethiopia — offline trivia quiz
 
